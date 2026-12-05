@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-11-21T17:19:19",
-  "description": "## [2.0.1](https://github.com/jkennethcarino/adobo/compare/v2.0.0...v2.0.1) (2026-11-21)\n\n### Bug Fixes\n\n* Include PATCHES.md with releases ([ad4f6fc](https://github.com/jkennethcarino/adobo/commit/ad4f6fcfc79db12d32c600c611f973d90416890e))",
-  "download_url": "https://github.com/jkennethcarino/adobo/releases/download/v2.0.1/patches-2.0.1.mpp",
+  "created_at": "2026-12-05T16:17:42",
+  "description": "feat(Reddit): Add Selectable text patch (#114)",
+  "download_url": "https://github.com/FahadBinHussain/adobo/releases/download/v2.0.2-selectable.1/patches-2.0.2-selectable.1.mpp",
   "signature_download_url": "",
-  "version": "2.0.1",
-  "public_key": "mIoxsHlobyL7P6VWwBAUUSXBJ5fyqMe9iqM1f3+LlF0="
+  "version": "2.0.2-selectable.1",
+  "public_key": ""
 }
