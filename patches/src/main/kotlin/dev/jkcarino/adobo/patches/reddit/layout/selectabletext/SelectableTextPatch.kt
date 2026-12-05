@@ -53,7 +53,9 @@ val selectableTextPatch = patch(
             )
         }
 
-        BaseHtmlTextViewSelectableFingerprint.matchAll().forEach { match ->
+        // Legacy BaseHtmlTextView callers exist in older Reddit versions (e.g. 2026.24.0)
+        // and may be absent in newer releases like 2026.47.0.
+        BaseHtmlTextViewSelectableFingerprint.matchAllOrNull()?.forEach { match ->
             val setSelectableMatch = match.instructionMatches.last()
             val boolRegister = setSelectableMatch.instruction.registersUsed[1]
 
