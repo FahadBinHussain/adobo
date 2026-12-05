@@ -1,6 +1,5 @@
 package dev.jkcarino.extension.reddit.frontpage;
 
-import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 
 @SuppressWarnings("unused")
@@ -21,7 +20,7 @@ public final class SelectableTextPatch implements Function2<Object, Object, Obje
     @Override
     public Object invoke(Object composer, Object changed) {
         callSelectionContainer(CHANGED_STATIC_CONTENT, DEFAULT_MODIFIER_FLAG, composer, null, content);
-        return Unit.INSTANCE;
+        return null;
     }
 
     // Body is replaced at patch time with an invoke-static/range to Compose SelectionContainer.
