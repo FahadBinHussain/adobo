@@ -27,9 +27,16 @@ val selectableTextPatch = patch(
             implMethodName = implMethod.name,
         ).originalMethod
 
+        val composerType = selectionContainerMethod.parameterTypes[2]
+        val modifierType = selectionContainerMethod.parameterTypes[3]
+        val contentType = selectionContainerMethod.parameterTypes[4]
+
         SelectionContainerCallStubFingerprint.method.addInstructions(
             0,
             """
+                check-cast p2, $composerType
+                check-cast p3, $modifierType
+                check-cast p4, $contentType
                 invoke-static/range {p0 .. p4}, $selectionContainerMethod
                 return-void
             """,
